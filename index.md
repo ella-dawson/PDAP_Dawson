@@ -23,10 +23,13 @@ I was able to identify 61 different patches and bandanas across my available dat
 1) Community
    a) Highly Similar Suit Pairings
 I found two pairings of flight suits which had a high similarity E & Q (Jaccard index: 0.8) and W & X (Jaccard index: 0.58). These higher degrees of similarity suggests that the owners of these suits likely spend higher amounts of time together and may be closer socially. To back up this conclusion I note that suit X and W are my roommates Jill and Shauna respectively, the high similarity in their suits is due to their close relationship, they often attend the same events and work on the same teams, they also sew patches onto their suits together. From this I can infer the owners of suits E and Q are likely closely related to each other, perhaps friends or roommates.
+<img width="1477" height="1389" alt="heat-map-similarity-array" src="https://github.com/user-attachments/assets/8be296ef-8541-473f-a5e7-73e08c042ce7" />
+
    b) Groups
 Through a community model my code identifies 7 distinct communities of close relation within my dataset. S-centric which was the most tight-knit and tied for the largest community. This is a vast difference from suits F and G which do not have any connections to  a community above the designated threshold > 0.20. I also note that pairs like E & Q are connected within broader communities as well, they are not isolated in their own community as W & X are.
+<img width="1189" height="1190" alt="communit-colour-coded-network" src="https://github.com/user-attachments/assets/7d27f265-97ee-4b8f-9701-d8dd79acfe2c" />
 
-2) Popularity vs. Uniqueness
+3) Popularity vs. Uniqueness
 There is a variety of patches identified (61 total) but a number of these are repeating to me this suggests a significance of these patches to being a part of the group. These images could have status symbols associated or a community value which they communicate.
 <img width="602" height="160" alt="image" src="https://github.com/user-attachments/assets/b7ade798-6a78-4111-995d-3d5e5be67aef" />
 
@@ -37,3 +40,6 @@ There is also significant evidence to suggest an encouragement of diversity, the
 I found while reviewing my data only aerospace engineering patches are documented, this is something I found intriguing because I know other specializations of engineering exist however they don't appear to have the same explicit definition and presence within the dataset. This could be due to my smaller dataset or this could be a behavioural note, perhaps aerospace is the more popular major or perhaps aerospace has different conventions which encourage more direct display of their degree - this could be explained by pride in their specific major/community.
 
 ## Paradata
+Access the [Paradata](paradata.md).
+
+## Exercises
