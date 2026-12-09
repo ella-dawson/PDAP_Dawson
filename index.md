@@ -43,3 +43,5 @@ I found while reviewing my data only aerospace engineering patches are documente
 Access the [Paradata](paradata.md).
 
 ## Exercises
+[Exercise01](exercises/01-Jaccard-Index.md)
+[Exercise02](exercises/02-Betweenness-Centrality-Community-Diagrams.md)
