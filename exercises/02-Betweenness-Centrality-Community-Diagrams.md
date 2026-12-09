@@ -17,5 +17,5 @@ I then created a visual with a colour code to help distinguish the communities i
 <img width="1189" height="1190" alt="communit-colour-coded-network" src="https://github.com/user-attachments/assets/38e7c23d-8d7d-4602-a253-d85d31114be2" />
 
 
-
+The aim of this exercise was to identify the communities which exist within the broader community of the "Eng cult"
 Skills Practiced: create network graph, betweenness centrality, visualize communities
