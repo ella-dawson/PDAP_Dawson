@@ -8,7 +8,7 @@ My focus for this exercise turned to the engineering community of Carleton Unive
 My "Artifacts" for this assignment consist of images of what the community refers to as flight suits and I engaged with my roommates (both engineering students) as my community link, perhaps similar in idea to advocates from descendant communities.
 
 ## Tools and Methodologies
-[Images](assets/images.md) with engineers wearing their flight suits are collected from social media. I started by taking screenshots of potentially useful images and then assigning each suit within them a number (1-42), this dataset was later shrunk due to legibility issues [see images here](data/isolated-suit-images.zip). 
+[Images](data/images.md) with engineers wearing their flight suits are collected from social media. I started by taking screenshots of potentially useful images and then assigning each suit within them a number (1-42), this dataset was later shrunk due to legibility issues [see images here](data/isolated-suit-images.zip). 
 Once the suit data was collected I used a [table](data/flight-suit-data.csv) to input the presence of different patches and bandanas. Most of this was done using observation and recording with certain help being offered from my engineering roommates where I found patches illegible.
 I then used a [colab](tools/colab-notebook-link.md) to transform the data into a series of plots and tables which helped me to read the similarity between each suit.
 At this point I opted to rename the suits a [legend](data/legend.md) has been created.
@@ -29,7 +29,7 @@ I found two pairings of flight suits which had a high similarity E & Q (Jaccard 
 Through a community model my code identifies 7 distinct communities of close relation within my dataset. S-centric which was the most tight-knit and tied for the largest community. This is a vast difference from suits F and G which do not have any connections to  a community above the designated threshold > 0.20. I also note that pairs like E & Q are connected within broader communities as well, they are not isolated in their own community as W & X are.
 <img width="1189" height="1190" alt="communit-colour-coded-network" src="https://github.com/user-attachments/assets/7d27f265-97ee-4b8f-9701-d8dd79acfe2c" />
 
-3) Popularity vs. Uniqueness
+2) Popularity vs. Uniqueness
 There is a variety of patches identified (61 total) but a number of these are repeating to me this suggests a significance of these patches to being a part of the group. These images could have status symbols associated or a community value which they communicate.
 <img width="602" height="160" alt="image" src="https://github.com/user-attachments/assets/b7ade798-6a78-4111-995d-3d5e5be67aef" />
 
@@ -43,5 +43,5 @@ I found while reviewing my data only aerospace engineering patches are documente
 Access the [Paradata](paradata.md).
 
 ## Exercises
-[Exercise01](exercises/01-Jaccard-Index.md)
-[Exercise02](exercises/02-Betweenness-Centrality-Community-Diagrams.md)
+- [Exercise01](exercises/01-Jaccard-Index.md)
+- [Exercise02](exercises/02-Betweenness-Centrality-Community-Diagrams.md)
